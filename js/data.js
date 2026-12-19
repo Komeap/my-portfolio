@@ -138,8 +138,8 @@ export const projects = [
             { src: "assets/img/projects/arctic-dungeon.jpg", caption: "Combats et gestion des PV / armure", caption_en: "Combat, health and armor system" },
             { src: "assets/img/projects/arctic-explore.jpg", caption: "Exploration dans l'obscurité du donjon", caption_en: "Exploring the dark frozen dungeon" }
         ],
-        github: "",
-        repoVisibility: "local",
+        github: "https://github.com/Komeap/Arctic-Lights",
+        repoVisibility: "public",
         demo: ""
     },
 
@@ -184,8 +184,8 @@ export const projects = [
             { src: "assets/img/projects/bateau-cfd.jpg", caption: "Étude CFD hydrodynamique des vortex", caption_en: "Hydrodynamic CFD vortex study" },
             { src: "assets/img/projects/bateau-elec.jpg", caption: "Schéma PWM : Arduino, récepteur RC et transistors NPN", caption_en: "PWM switching circuit: Arduino, RC & NPN" }
         ],
-        github: "",
-        repoVisibility: "local",
+        github: "https://github.com/Komeap/Bateau-Foils",
+        repoVisibility: "public",
         demo: ""
     },
     {
@@ -292,8 +292,8 @@ float t_dep = std::min(attenteTotale, margeMinFermeture);
     return packet;
 }`
         },
-        github: "",
-        repoVisibility: "local",
+        github: "https://github.com/Komeap/BLE-ESP32-Reverse-Engineering",
+        repoVisibility: "public",
         demo: ""
     },
     {
