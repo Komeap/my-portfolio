@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Serveur de tablatures auto-heberge &amp; experimentation audio">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E7E4DC" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716C"/>
+    </marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; fill: #1D4ED8; }
+      .sub { font-size: 13px; fill: #57534E; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #171717; }
+      .box-text { font-size: 12px; fill: #57534E; }
+      .code-text { font-size: 11.5px; fill: #1E293B; }
+      .pill-text { font-size: 11px; font-weight: 600; fill: #1D4ED8; }
+      .metric-val { font-size: 22px; font-weight: 800; fill: #171717; }
+      .metric-lbl { font-size: 11px; fill: #57534E; }
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#F6F5F0"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="none" stroke="#DEDBD2" stroke-width="1"/>
+  <text x="44" y="54" class="mono kicker">PYTHON / FASTAPI &amp; FLUTTER</text>
+  <text x="44" y="76" class="sans sub">Serveur de tablatures auto-heberge &amp; experimentation audio</text>
+  <line x1="44" y1="92" x2="756" y2="92" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="44" y="128" width="210" height="146" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="58" y="154" class="sans box-title" style="fill:#171717">Client Mobile Flutter</text>
+  <text x="58" y="174" class="mono code-text" style="fill:#44403C">Saisie manuelle de tabs</text>
+  <text x="58" y="192" class="mono code-text" style="fill:#44403C">Consultation depuis tel.</text>
+  <text x="58" y="210" class="mono code-text" style="fill:#44403C">Enregistrement audio</text>
+  <text x="58" y="228" class="mono code-text" style="fill:#44403C">guitare en direct</text>
+  <line x1="254" y1="200" x2="290" y2="200" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="295" y="128" width="210" height="146" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="309" y="154" class="sans box-title" style="fill:#1E3A8A">API Python / FastAPI</text>
+  <text x="309" y="174" class="mono code-text" style="fill:#44403C">Auto-heberge sur PC</text>
+  <text x="309" y="192" class="mono code-text" style="fill:#44403C">Swagger interactif /docs</text>
+  <text x="309" y="210" class="mono code-text" style="fill:#44403C">Makefile (install/run)</text>
+  <text x="309" y="228" class="mono code-text" style="fill:#44403C">Isolation venv Python</text>
+  <line x1="505" y1="200" x2="541" y2="200" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="546" y="128" width="210" height="146" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="560" y="154" class="sans box-title" style="fill:#171717">Moteur tabEngine.py</text>
+  <text x="560" y="174" class="mono code-text" style="fill:#44403C">Stockage &amp; sync tabs</text>
+  <text x="560" y="192" class="mono code-text" style="fill:#44403C">Traitement signal audio</text>
+  <text x="560" y="210" class="mono code-text" style="fill:#44403C">Transcription en tabs</text>
+  <text x="560" y="228" class="mono code-text" style="fill:#44403C">(module experimental)</text>
+
+  <rect x="44" y="308" width="712" height="142" rx="8" fill="#FFFFFF" stroke="#D6D3CB"/>
+  <text x="64" y="338" class="sans box-title">Automatisation &amp; Workflow serveur</text>
+  <rect x="64" y="356" width="672" height="72" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="82" y="382" class="mono code-text">$ make install   # Cree le venv et installe les dependances FastAPI</text>
+  <text x="82" y="402" class="mono code-text">$ make run       # Demarre l&apos;API -&gt; http://127.0.0.1:8000/docs</text>
+  <text x="82" y="422" class="mono code-text">$ make clean     # Nettoie venv et __pycache__</text>
+
+</svg>

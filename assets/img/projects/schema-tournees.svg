@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Solveur OPHS-TW — Backward DP, GRASP Multi-Start &amp; VND">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E7E4DC" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716C"/>
+    </marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; fill: #1D4ED8; }
+      .sub { font-size: 13px; fill: #57534E; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #171717; }
+      .box-text { font-size: 12px; fill: #57534E; }
+      .code-text { font-size: 11.5px; fill: #1E293B; }
+      .pill-text { font-size: 11px; font-weight: 600; fill: #1D4ED8; }
+      .metric-val { font-size: 22px; font-weight: 800; fill: #171717; }
+      .metric-lbl { font-size: 11px; fill: #57534E; }
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#F6F5F0"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="none" stroke="#DEDBD2" stroke-width="1"/>
+  <text x="44" y="54" class="mono kicker">C++ / COMBINATORIAL OPTIMIZATION</text>
+  <text x="44" y="76" class="sans sub">Solveur OPHS-TW — Backward DP, GRASP Multi-Start &amp; VND</text>
+  <line x1="44" y1="92" x2="756" y2="92" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="44" y="114" width="210" height="108" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="58" y="140" class="sans box-title" style="fill:#171717">1. Backward DP</text>
+  <text x="58" y="160" class="mono code-text" style="fill:#44403C">Complexite O(J * H^2)</text>
+  <text x="58" y="178" class="mono code-text" style="fill:#44403C">Chemin d&apos;hotels faisable</text>
+  <text x="58" y="196" class="mono code-text" style="fill:#44403C">Date depart opt. O(k)</text>
+  <line x1="254" y1="168" x2="290" y2="168" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="295" y="114" width="210" height="108" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="309" y="140" class="sans box-title" style="fill:#171717">2. GRASP Multi-Start</text>
+  <text x="309" y="160" class="mono code-text" style="fill:#44403C">60 iterations RCL</text>
+  <text x="309" y="178" class="mono code-text" style="fill:#44403C">Selection hotels &amp; POI</text>
+  <text x="309" y="196" class="mono code-text" style="fill:#44403C">Ratio score / cout temps</text>
+  <line x1="505" y1="168" x2="541" y2="168" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="546" y="114" width="210" height="108" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="560" y="140" class="sans box-title" style="fill:#1E3A8A">3. Recherche VND</text>
+  <text x="560" y="160" class="mono code-text" style="fill:#44403C">Insert + 2-opt intra</text>
+  <text x="560" y="178" class="mono code-text" style="fill:#44403C">Replace + ChangeHotel</text>
+  <text x="560" y="196" class="mono code-text" style="fill:#44403C">0 erreur verificateur</text>
+
+  <rect x="44" y="246" width="470" height="210" rx="8" fill="#FFFFFF" stroke="#D6D3CB"/>
+  <text x="62" y="274" class="sans box-title">Progression sur 27 instances OPHS-TW (% de l&apos;optimal)</text>
+
+  <text x="62" y="314" class="mono code-text">V3 Baseline</text>
+  <rect x="172" y="300" width="142" height="18" rx="4" fill="#CBD5E1"/>
+  <text x="322" y="314" class="mono code-text">47.2% (&gt;850 s)</text>
+
+  <text x="62" y="350" class="mono code-text">J1 BackDP</text>
+  <rect x="172" y="336" width="188" height="18" rx="4" fill="#93C5FD"/>
+  <text x="368" y="350" class="mono code-text">62.7% (0.09 s)</text>
+
+  <text x="62" y="386" class="mono code-text">J2 GRASP</text>
+  <rect x="172" y="372" width="228" height="18" rx="4" fill="#3B82F6"/>
+  <text x="408" y="386" class="mono code-text">76.1% (1.79 s)</text>
+
+  <text x="62" y="422" class="mono code-text" style="font-weight:700;fill:#1D4ED8">J3 + VND</text>
+  <rect x="172" y="408" width="284" height="20" rx="4" fill="#1D4ED8"/>
+  <text x="464" y="423" class="mono code-text" style="font-weight:700;fill:#1D4ED8">94.5%</text>
+
+  <rect x="534" y="246" width="222" height="96" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="554" y="286" class="sans metric-val" style="fill:#1D4ED8">94,5 %</text>
+  <text x="554" y="308" class="sans metric-lbl">Optimalite moyenne</text>
+  <text x="554" y="326" class="mono metric-lbl">9 / 27 optimaux prouves</text>
+
+  <rect x="534" y="360" width="222" height="96" rx="8" fill="#FFFFFF" stroke="#D6D3CB"/>
+  <text x="554" y="400" class="sans metric-val">14,09 s</text>
+  <text x="554" y="422" class="sans metric-lbl">Temps total (27 instances)</text>
+  <text x="554" y="440" class="mono metric-lbl">Max 1.55 s sur Inst27</text>
+
+</svg>

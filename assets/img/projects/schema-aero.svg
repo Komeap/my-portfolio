@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Carnet de vol &amp; calculateur de vitesse de decollage (PEIP 2)">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E7E4DC" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716C"/>
+    </marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; fill: #1D4ED8; }
+      .sub { font-size: 13px; fill: #57534E; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #171717; }
+      .box-text { font-size: 12px; fill: #57534E; }
+      .code-text { font-size: 11.5px; fill: #1E293B; }
+      .pill-text { font-size: 11px; font-weight: 600; fill: #1D4ED8; }
+      .metric-val { font-size: 22px; font-weight: 800; fill: #171717; }
+      .metric-lbl { font-size: 11px; fill: #57534E; }
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#F6F5F0"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="none" stroke="#DEDBD2" stroke-width="1"/>
+  <text x="44" y="54" class="mono kicker">PHP / MYSQL — WEB &amp; AERONAUTICS</text>
+  <text x="44" y="76" class="sans sub">Carnet de vol &amp; calculateur de vitesse de decollage (PEIP 2)</text>
+  <line x1="44" y1="92" x2="756" y2="92" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="44" y="122" width="215" height="142" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="58" y="148" class="sans box-title" style="fill:#171717">Interface Web PHP</text>
+  <text x="58" y="168" class="mono code-text" style="fill:#44403C">Gestion Avions &amp; Pistes</text>
+  <text x="58" y="186" class="mono code-text" style="fill:#44403C">Carnet de vol &amp; notes</text>
+  <text x="58" y="204" class="mono code-text" style="fill:#44403C">Systeme d&apos;amis &amp; auth</text>
+  <text x="58" y="222" class="mono code-text" style="fill:#44403C">Sessions PHP (login/reg)</text>
+  <line x1="259" y1="193" x2="291" y2="193" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="296" y="122" width="215" height="142" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="310" y="148" class="sans box-title" style="fill:#1E3A8A">Calculateur Physique</text>
+  <text x="310" y="168" class="mono code-text" style="fill:#44403C">Vitesse de decollage</text>
+  <text x="310" y="186" class="mono code-text" style="fill:#44403C">Densite air rho = P/(R*T)</text>
+  <text x="310" y="204" class="mono code-text" style="fill:#44403C">Surface alaire &amp; Cl</text>
+  <text x="310" y="222" class="mono code-text" style="fill:#44403C">Validation Cessna 172</text>
+  <line x1="511" y1="193" x2="543" y2="193" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="548" y="122" width="208" height="142" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="562" y="148" class="sans box-title" style="fill:#171717">Base MySQL (XAMPP)</text>
+  <text x="562" y="168" class="mono code-text" style="fill:#44403C">MCD relationnel complet</text>
+  <text x="562" y="186" class="mono code-text" style="fill:#44403C">Requetes CRUD PHP/SQL</text>
+  <text x="562" y="204" class="mono code-text" style="fill:#44403C">Persistance pilotes,</text>
+  <text x="562" y="222" class="mono code-text" style="fill:#44403C">vols et appareils</text>
+
+  <rect x="44" y="294" width="712" height="156" rx="8" fill="#FFFFFF" stroke="#D6D3CB"/>
+  <text x="64" y="324" class="sans box-title">Formule embarquee dans Calculateur.php</text>
+  <rect x="64" y="344" width="672" height="52" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="400" y="376" text-anchor="middle" class="mono box-title" style="fill:#1D4ED8">V_decollage (km/h) = sqrt( (2 * m * g) / (rho * S * Cl) ) * 3.6</text>
+  <text x="64" y="424" class="mono code-text" style="fill:#57534E">Exemple Cessna 172 (1000 kg, S = 16.2 m^2, Cl = 1, 20 C, 1021 hPa) -&gt; ~72 km/h</text>
+
+</svg>

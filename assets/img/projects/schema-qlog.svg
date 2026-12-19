@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Audit qualite Corpo Padel — pytest, Cypress E2E &amp; GitHub Actions">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E7E4DC" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716C"/>
+    </marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; fill: #1D4ED8; }
+      .sub { font-size: 13px; fill: #57534E; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #171717; }
+      .box-text { font-size: 12px; fill: #57534E; }
+      .code-text { font-size: 11.5px; fill: #1E293B; }
+      .pill-text { font-size: 11px; font-weight: 600; fill: #1D4ED8; }
+      .metric-val { font-size: 22px; font-weight: 800; fill: #171717; }
+      .metric-lbl { font-size: 11px; fill: #57534E; }
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#F6F5F0"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="none" stroke="#DEDBD2" stroke-width="1"/>
+  <text x="44" y="54" class="mono kicker">QA / TESTING &amp; CI-CD</text>
+  <text x="44" y="76" class="sans sub">Audit qualite Corpo Padel — pytest, Cypress E2E &amp; GitHub Actions</text>
+  <line x1="44" y1="92" x2="756" y2="92" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="44" y="114" width="215" height="138" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="58" y="140" class="sans box-title" style="fill:#171717">Application auditee</text>
+  <text x="58" y="160" class="mono code-text" style="fill:#44403C">Corpo Padel (Tournois)</text>
+  <text x="58" y="178" class="mono code-text" style="fill:#44403C">Back : FastAPI + SQLite</text>
+  <text x="58" y="196" class="mono code-text" style="fill:#44403C">JWT + bcrypt + SQLAlchemy</text>
+  <text x="58" y="214" class="mono code-text" style="fill:#44403C">Front : Vue 3 + Pinia</text>
+  <line x1="259" y1="183" x2="291" y2="183" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="296" y="114" width="215" height="138" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="310" y="140" class="sans box-title" style="fill:#1E3A8A">Tests Automatises</text>
+  <text x="310" y="160" class="mono code-text" style="fill:#44403C">Backend : pytest + httpx</text>
+  <text x="310" y="178" class="mono code-text" style="fill:#44403C">Couverture HTML (htmlcov)</text>
+  <text x="310" y="196" class="mono code-text" style="fill:#44403C">E2E Cypress (4 suites):</text>
+  <text x="310" y="214" class="mono code-text" style="fill:#44403C">auth, user, admin, visiteur</text>
+  <line x1="511" y1="183" x2="543" y2="183" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="548" y="114" width="208" height="138" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="562" y="140" class="sans box-title" style="fill:#171717">Pipeline CI / CD</text>
+  <text x="562" y="160" class="mono code-text" style="fill:#44403C">GitHub Actions (ci.yml)</text>
+  <text x="562" y="178" class="mono code-text" style="fill:#44403C">Lint &amp; Build frontend</text>
+  <text x="562" y="196" class="mono code-text" style="fill:#44403C">Tests API + E2E auto</text>
+  <text x="562" y="214" class="mono code-text" style="fill:#44403C">Validation sur chaque PR</text>
+
+  <rect x="44" y="284" width="712" height="170" rx="8" fill="#FFFFFF" stroke="#D6D3CB"/>
+  <text x="64" y="314" class="sans box-title">Couverture de test mise en place (TP Qualite Logicielle — Polytech 4A)</text>
+  <g transform="translate(64, 336)">
+    <rect x="0" y="0" width="210" height="92" rx="6" fill="#F8FAFC" stroke="#D6D3CB"/>
+    <text x="16" y="28" class="mono pill-text">01 · BACKEND</text>
+    <text x="16" y="50" class="sans box-title" style="font-size:13px">pytest &amp; httpx</text>
+    <text x="16" y="70" class="sans box-text">Routes auth, matchs, poules</text>
+
+    <rect x="230" y="0" width="210" height="92" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="246" y="28" class="mono pill-text">02 · END-TO-END</text>
+    <text x="246" y="50" class="sans box-title" style="font-size:13px">Cypress E2E</text>
+    <text x="246" y="70" class="sans box-text">Parcours reels multi-roles</text>
+
+    <rect x="460" y="0" width="212" height="92" rx="6" fill="#F8FAFC" stroke="#D6D3CB"/>
+    <text x="476" y="28" class="mono pill-text">03 · CI / CD</text>
+    <text x="476" y="50" class="sans box-title" style="font-size:13px">GitHub Actions</text>
+    <text x="476" y="70" class="sans box-text">Execution auto + rapports</text>
+  </g>
+
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Bibliotheque generique de gestion de graphes (Templates, I/O, Exceptions)">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E7E4DC" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716C"/>
+    </marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; fill: #1D4ED8; }
+      .sub { font-size: 13px; fill: #57534E; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #171717; }
+      .box-text { font-size: 12px; fill: #57534E; }
+      .code-text { font-size: 11.5px; fill: #1E293B; }
+      .pill-text { font-size: 11px; font-weight: 600; fill: #1D4ED8; }
+      .metric-val { font-size: 22px; font-weight: 800; fill: #171717; }
+      .metric-lbl { font-size: 11px; fill: #57534E; }
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#F6F5F0"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="none" stroke="#DEDBD2" stroke-width="1"/>
+  <text x="44" y="54" class="mono kicker">C++ / OBJECT-ORIENTED ARCHITECTURE</text>
+  <text x="44" y="76" class="sans sub">Bibliotheque generique de gestion de graphes (Templates, I/O, Exceptions)</text>
+  <line x1="44" y1="92" x2="756" y2="92" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="44" y="114" width="224" height="140" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="58" y="140" class="sans box-title" style="fill:#1E3A8A">Modele Generique &lt;T&gt;</text>
+  <text x="58" y="160" class="mono code-text" style="fill:#44403C">PGraphOrient&lt;PSommet, CArc&gt;</text>
+  <text x="58" y="178" class="mono code-text" style="fill:#44403C">PGraphNonOrient&lt;S, A&gt;</text>
+  <text x="58" y="196" class="mono code-text" style="fill:#44403C">PSommet / CArc</text>
+  <text x="58" y="214" class="mono code-text" style="fill:#44403C">Separation responsabilites</text>
+  <line x1="268" y1="184" x2="300" y2="184" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="305" y="114" width="214" height="140" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="319" y="140" class="sans box-title" style="fill:#171717">Persistance &amp; I/O</text>
+  <text x="319" y="160" class="mono code-text" style="fill:#44403C">PReadFile / PReadTXT</text>
+  <text x="319" y="178" class="mono code-text" style="fill:#44403C">PSaveToFile / PSaveToTXT</text>
+  <text x="319" y="196" class="mono code-text" style="fill:#44403C">PAfficherGrapheConsole</text>
+  <text x="319" y="214" class="mono code-text" style="fill:#44403C">Templates .h + .tpp</text>
+  <line x1="519" y1="184" x2="551" y2="184" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="556" y="114" width="200" height="140" rx="8" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="570" y="140" class="sans box-title" style="fill:#171717">Robustesse &amp; Bench</text>
+  <text x="570" y="160" class="mono code-text" style="fill:#44403C">CException &amp; codes</text>
+  <text x="570" y="178" class="mono code-text" style="fill:#44403C">EnumErreurGraphe</text>
+  <text x="570" y="196" class="mono code-text" style="fill:#44403C">benchmark.h / .tpp</text>
+  <text x="570" y="214" class="mono code-text" style="fill:#44403C">CLI interactive</text>
+
+  <rect x="44" y="284" width="712" height="170" rx="8" fill="#FFFFFF" stroke="#D6D3CB"/>
+  <text x="64" y="314" class="sans box-title">Reutilisation sur un second sujet impose</text>
+  <text x="64" y="338" class="sans box-text">Conception modulaire en C++ oriente objet : la bibliotheque de graphes a ete concue comme socle</text>
+  <text x="64" y="358" class="sans box-text">generique reutilisable, puis directement exploitee sans refonte pour resoudre un second probleme.</text>
+  <rect x="64" y="378" width="672" height="54" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="82" y="402" class="mono code-text">PReadTXT readText;</text>
+  <text x="82" y="420" class="mono code-text">PGraphOrient&lt;PSommet&lt;&gt;, CArc&gt;* graphe = readText.RFIReadFile(argv[1], arg);</text>
+
+</svg>

@@ -3,141 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="metaTitle">Julien Toulzac | Ingénieur informatique</title>
-    <meta name="description" data-i18n-content="metaDescription" content="Portfolio de Julien Toulzac, ingénieur informatique spécialisé en développement, systèmes embarqués et IoT.">
-    <meta name="theme-color" content="#07111f">
-    <meta property="og:title" content="Portfolio | Julien Toulzac">
-    <meta property="og:description" content="Découvrez les projets, expériences et compétences de Julien Toulzac.">
+    <title data-i18n="metaTitle">Julien Toulzac — Portfolio d'ingénieur informatique</title>
+    <meta name="description" data-i18n-content="metaDescription" content="Portfolio technique de Julien Toulzac, élève-ingénieur informatique à Polytech Tours : IA, systèmes embarqués, cybersécurité et développement logiciel.">
+    <meta name="theme-color" content="#FAF9F5">
+    <meta property="og:title" content="Julien Toulzac — Portfolio">
+    <meta property="og:description" content="Projets techniques, études de cas et parcours de Julien Toulzac (Polytech Tours).">
     <meta property="og:type" content="website">
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-    <!-- Lien vers le CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <nav id="navbar" aria-label="Navigation principale">
-        <button class="navbar__toggle" type="button" data-i18n-aria-label="openMenu" aria-label="Ouvrir le menu" aria-controls="navbar-menu" aria-expanded="false">
-            <span aria-hidden="true"></span>
-            <span aria-hidden="true"></span>
-            <span aria-hidden="true"></span>
-        </button>
-        <ul id="navbar-menu">
-            <li><a class="navbar_btn navbar_btn--brand" href="#accueil" data-i18n-aria-label="homeAria">JT<span>.</span></a></li>
-            <li><a class="navbar_btn" href="#about" data-i18n="navAbout">À propos</a></li>
-            <li><a class="navbar_btn" href="#projects" data-i18n="navProjects">Projets</a></li>
-            <li><a class="navbar_btn" href="#experiences" data-i18n="navExperience">Expériences</a></li>
-            <li><a class="navbar_btn" href="#skills" data-i18n="navSkills">Connaissances</a></li>
-            <li><a class="navbar_btn" href="#education" data-i18n="navEducation">Formation</a></li>
-            <li><a class="navbar_btn navbar_btn--contact" href="#contact" data-i18n="navContact">Me contacter <span aria-hidden="true">↗</span></a></li>
-            <li><button class="language-toggle" type="button" data-language-toggle aria-label="Switch to English"><span class="language-toggle__active">FR</span><span aria-hidden="true">/</span><span>EN</span></button></li>
-        </ul>
-    </nav>
-    <main>
-        <section id="accueil" class="home">
-            <div class="home__grid" aria-hidden="true"></div>
-            <div class="home__meta"><span>PORTFOLIO / 2026</span><span>TOURS · FR</span></div>
-            <div class="name">
-                <p class="name__kicker"><span class="status-dot"></span> <span data-i18n="availability">Disponible pour de nouveaux projets</span></p>
-                <h1 class="name__title"><span>Julien</span><span>TOULZAC<span class="name__accent">.</span></span></h1>
-                <div class="name__bottomline">
-                    <p class="name__about" data-i18n="heroAbout">Concepteur et développeur de solutions utiles, lisibles et durables.</p>
-                    <p class="name__subtitle" data-i18n="heroSubtitle">Ingénieur informatique</p>
-                </div>
-            </div>
-            <div class="home__footer"><span>Scroll to explore</span><span class="home__line"></span><span>01 — 08</span></div>
-
-            <a class="scroll_btn" href="#about" data-i18n-aria-label="scrollAbout" aria-label="Voir la section À propos">
-                <span aria-hidden="true" class="scroll_btn__icon"></span>
+    <header class="topbar" id="topbar">
+        <div class="container topbar__inner">
+            <a class="brand" href="#top" data-i18n-aria-label="homeAria" aria-label="Retour à l'accueil">
+                Julien Toulzac<span class="brand__dot" aria-hidden="true">.</span>
             </a>
-        </section>
 
-        <section id="about" class="about">
-            <div class="about__intro">
-                <div class="about__profile" aria-hidden="true">
-                    <span>JT</span>
-                </div>
+            <nav class="nav" id="main-nav" aria-label="Navigation principale">
+                <a class="nav__link" href="#projects" data-i18n="navProjects">Projets</a>
+                <a class="nav__link" href="#background" data-i18n="navBackground">Parcours</a>
+                <a class="nav__link" href="#contact" data-i18n="navContact">Contact</a>
+                <a class="nav__cv" id="nav-cv-link" href="assets/CV-Julien-Toulzac.pdf" target="_blank" rel="noreferrer" data-i18n="navCv">CV (PDF)</a>
+                <button class="lang-switch" type="button" data-language-toggle aria-label="Switch to English">
+                    <span class="lang-switch__item" data-lang-option="fr">FR</span>
+                    <span class="lang-switch__item" data-lang-option="en">EN</span>
+                </button>
+            </nav>
 
-                <div class="about__content">
-                    <p class="about__eyebrow" data-i18n="aboutEyebrow">01 / À propos</p>
-                    <h2 data-i18n="aboutTitle">À propos de moi</h2>
-                    <p class="about__text" data-i18n="aboutText">
-                        Je suis Julien TOULZAC, un ingénieur informatique passionné par la résolution de
-                        problèmes techniques complexes. Ma curiosité m'a amené à explorer des domaines
-                        variés, de l'optimisation logicielle au reverse-engineering, en alliant rigueur
-                        analytique et créativité.
-                    </p>
-                </div>
-            </div>
-
-            <div class="about__highlights">
-                <article class="about__highlight">
-                    <span class="about__icon" aria-hidden="true">01</span>
-                    <h3 data-i18n="highlightTechTitle">Informatique &amp; cybersécurité</h3>
-                    <p data-i18n="highlightTechText">J'aime programmer et découvrir de nouvelles technologies, notamment dans le développement de jeux vidéo. Je m'intéresse aussi à la cybersécurité et au hacking éthique pour mieux comprendre les systèmes et contribuer à les sécuriser.</p>
-                </article>
-                <article class="about__highlight">
-                    <span class="about__icon" aria-hidden="true">02</span>
-                    <h3 data-i18n="highlightResearchTitle">Ce que je recherche</h3>
-                    <p data-i18n="highlightResearchText">Tout type d'expérience stimulante où je peux apprendre de nouvelles choses, développer mes compétences et continuer à évoluer.</p>
-                </article>
-                <article class="about__highlight">
-                    <span class="about__icon" aria-hidden="true">03</span>
-                    <h3 data-i18n="highlightHobbiesTitle">Mes hobbies</h3>
-                    <p data-i18n="highlightHobbiesText">Jeu vidéo, programmation, théâtre, guitare, escalade et baby-foot.</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="projects" class="projects">
-            <div class="section-heading section-heading--dark"><p class="section-eyebrow" data-i18n="projectsEyebrow">02 / Sélection</p><h2 data-i18n="projectsTitle">Projets choisis</h2></div>
-            <div class="projects__carousel" data-i18n-aria-label="projectsCarouselLabel" aria-label="Carrousel des projets">
-                <button class="projects__nav projects__nav--previous" type="button" data-i18n-aria-label="previousProject" aria-label="Projet précédent">&lt;</button>
-                <div id="projects-container" class="projects__grid"></div>
-                <button class="projects__nav projects__nav--next" type="button" data-i18n-aria-label="nextProject" aria-label="Projet suivant">&gt;</button>
-            </div>
-        </section>
-
-        <section id="experiences" class="experiences">
-            <div class="section-heading section-heading--dark"><p class="section-eyebrow" data-i18n="experienceEyebrow">03 / Parcours</p><h2 data-i18n="experienceTitle">Expériences</h2></div>
-            <div id="experience-container" class="timeline"></div>
-            <button id="experience-toggle" class="experience-toggle" type="button" aria-expanded="false" aria-controls="experience-container">
-                <span class="experience-toggle__icon" aria-hidden="true">+</span>
-                <span data-i18n="showOlderExperiences">Voir les expériences précédentes</span>
+            <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" data-i18n-aria-label="openMenu" aria-label="Ouvrir le menu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
             </button>
-        </section>
+        </div>
+    </header>
 
-        <section id="skills" class="skills">
-            <div class="section-heading">
-                <p class="section-eyebrow" data-i18n="skillsEyebrow">Savoir-faire</p>
-                <h2 data-i18n="skillsTitle">Connaissances</h2>
+    <main id="top">
+        <!-- INTRO COMPACTE : complément direct du CV -->
+        <section class="intro" aria-labelledby="intro-title">
+            <div class="container intro__grid">
+                <div class="intro__main">
+                    <p class="intro__meta" data-i18n="introMeta">Polytech Tours · 4e année Informatique · Tours, France</p>
+                    <h1 id="intro-title" class="intro__title" data-i18n="introTitle">Ingénierie logicielle, IA, systèmes embarqués &amp; cybersécurité.</h1>
+                    <p class="intro__bio" data-i18n="introBio">
+                        Je suis Julien Toulzac, élève-ingénieur en informatique curieux et autonome. Ce carnet rassemble mes réalisations techniques — applications déployées, émulation bas niveau, robotique, optimisation et rétro-ingénierie — en complément de mon CV.
+                    </p>
+                    <div class="intro__actions" id="intro-actions"></div>
+                </div>
+
+                <aside class="intro__card" aria-label="Repères rapides">
+                    <dl class="facts">
+                        <div class="facts__row">
+                            <dt data-i18n="factGoalLabel">Objectif</dt>
+                            <dd data-i18n="factGoalValue">Stage en développement IA, logiciel ou cybersécurité</dd>
+                        </div>
+                        <div class="facts__row">
+                            <dt data-i18n="factFocusLabel">Domaines</dt>
+                            <dd data-i18n="factFocusValue">IA &amp; optimisation, bas niveau / embarqué, sécurité, apps</dd>
+                        </div>
+                        <div class="facts__row">
+                            <dt data-i18n="factSchoolLabel">Formation</dt>
+                            <dd data-i18n="factSchoolValue">Polytech Tours · Département Informatique (Bac +4)</dd>
+                        </div>
+                        <div class="facts__row">
+                            <dt data-i18n="factLocationLabel">Localisation</dt>
+                            <dd>Tours, France · <span data-i18n="factMobility">Mobilité</span></dd>
+                        </div>
+                    </dl>
+                </aside>
             </div>
-            <div id="skills-container" class="skills__grid"></div>
         </section>
 
-        <section id="education" class="education">
-            <div class="section-heading">
-                <p class="section-eyebrow" data-i18n="educationEyebrow">Parcours</p>
-                <h2 data-i18n="educationTitle">Formation</h2>
+        <!-- PROJETS : cœur du portfolio (~80 % de la page) -->
+        <section id="projects" class="section projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-head section-head--split">
+                    <div>
+                        <p class="eyebrow" data-i18n="projectsEyebrow">Études de cas &amp; code</p>
+                        <h2 id="projects-title" class="section-title">
+                            <span data-i18n="projectsTitle">Projets</span>
+                            <span class="count-pill" id="projects-count"></span>
+                        </h2>
+                    </div>
+                    <div class="filter-bar" id="project-filters" role="group" data-i18n-aria-label="filterLabel" aria-label="Filtrer les projets par domaine"></div>
+                </div>
+
+                <!-- Niveau 1 : Projets phares -->
+                <div id="featured-block" class="projects-block">
+                    <div class="block-label">
+                        <span data-i18n="featuredHeading">Projets phares</span>
+                        <span class="block-label__hint" data-i18n="clickHint">Cliquer sur un projet pour voir les captures, l'architecture et le code</span>
+                    </div>
+                    <div id="featured-projects" class="featured-grid"></div>
+                </div>
+
+                <!-- Niveau 2 : Autres projets sélectionnés -->
+                <div id="selected-block" class="projects-block">
+                    <div class="block-label">
+                        <span data-i18n="selectedHeading">Autres réalisations</span>
+                    </div>
+                    <div id="selected-projects" class="selected-grid"></div>
+                </div>
+
+                <!-- Niveau 3 : Projets académiques & archives (discrets mais 100 % consultables) -->
+                <div id="archive-block" class="projects-block projects-block--archive">
+                    <div class="block-label">
+                        <span data-i18n="archiveHeading">Projets académiques &amp; archives</span>
+                        <span class="block-label__hint" data-i18n="archiveHint">Projets de cours consultables en détail</span>
+                    </div>
+                    <div id="archive-projects" class="archive-list"></div>
+                </div>
             </div>
-            <div id="education-container" class="education__list"></div>
         </section>
 
-        <section id="contact" class="contact">
-            <div class="contact__intro">
-                <p class="section-eyebrow" data-i18n="contactEyebrow">Une idée, un projet ?</p>
-                <h2 data-i18n="contactTitle">Travaillons ensemble</h2>
-                <p data-i18n="contactText">Retrouve-moi ici ou contacte-moi directement pour échanger sur une opportunité.</p>
+        <!-- PARCOURS CONDENSÉ : Expériences + Formation + Compétences -->
+        <section id="background" class="section background" aria-labelledby="background-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow" data-i18n="backgroundEyebrow">Repères</p>
+                    <h2 id="background-title" class="section-title" data-i18n="backgroundTitle">Parcours &amp; compétences</h2>
+                </div>
+
+                <div class="background__grid">
+                    <div class="background__col">
+                        <h3 class="sub-heading" data-i18n="experienceTitle">Expériences</h3>
+                        <div id="experience-container" class="exp-list"></div>
+                        <button id="experience-toggle" class="btn-text" type="button" aria-expanded="false" aria-controls="experience-container">
+                            <span data-i18n="showOlderExperiences">Afficher les expériences antérieures</span>
+                        </button>
+                    </div>
+
+                    <div class="background__col background__col--side">
+                        <div class="side-panel">
+                            <h3 class="sub-heading" data-i18n="educationTitle">Formation</h3>
+                            <div id="education-container" class="edu-list"></div>
+                        </div>
+
+                        <div class="side-panel">
+                            <h3 class="sub-heading" data-i18n="skillsTitle">Compétences &amp; langues</h3>
+                            <div id="skills-container" class="skills-list"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div id="contact-container" class="contact__links"></div>
         </section>
 
+        <!-- CONTACT & CV -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="contact-box">
+                    <div class="contact-box__intro">
+                        <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+                        <h2 id="contact-title" class="section-title" data-i18n="contactTitle">Échanger sur un stage ou un projet</h2>
+                        <p class="contact-box__text" data-i18n="contactText">Disponible pour échanger autour d'opportunités en développement IA, logiciel, systèmes embarqués ou cybersécurité.</p>
+                    </div>
+                    <div id="contact-container" class="contact-links"></div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="site-footer">
-        <span>© <span id="current-year"></span> Julien TOULZAC</span>
-        <a href="#accueil" data-i18n="backToTop">Retour en haut</a>
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© <span id="current-year"></span> Julien Toulzac · Tours, France</span>
+            <a href="#top" class="footer__top" data-i18n="backToTop">Haut de page ↑</a>
+        </div>
     </footer>
 
-    <!-- Import du JS en tant que module -->
+    <!-- Modale d'étude de cas projet (unique, hydratée dynamiquement) -->
+    <dialog class="modal" id="project-modal" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal__shell">
+            <div class="modal__topbar">
+                <div class="modal__meta" id="modal-meta"></div>
+                <button class="modal__close" id="modal-close" type="button" data-i18n-aria-label="close" aria-label="Fermer">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal__body" id="modal-body"></div>
+        </div>
+    </dialog>
+
+    <!-- Lightbox zoom image plein écran (dialog natif pour rester au-dessus de la modale) -->
+    <dialog class="lightbox" id="image-lightbox" aria-modal="true" aria-label="Aperçu agrandi">
+        <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Fermer l'aperçu">×</button>
+        <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Image précédente">‹</button>
+        <figure class="lightbox__figure">
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Image suivante">›</button>
+    </dialog>
+
     <script type="module" src="js/script.js"></script>
 </body>
 </html>
